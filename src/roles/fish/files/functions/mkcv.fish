@@ -10,6 +10,7 @@ function mkcv
         string replace -a ' ' '_'
     )
 
+    cd ~/job/companies/
     mkdir -p $name
     cd $name
     mv ~/Downloads/{$user_name}_Modular_CV.pdf ./{$user_name}_{$role}_CV.pdf
