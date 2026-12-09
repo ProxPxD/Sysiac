@@ -33,6 +33,10 @@
       - telegram-desktop-bin
       - signal-desktop-beta-bin
       - inkscape-bin
+
+      - tuimessenger-bin
+      - wl-clipboard
+      - yazi
     state: present
   become: true
   become_user: '{{linux_user}}'
