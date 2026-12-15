@@ -2,9 +2,10 @@
   import_tasks: ../tasks/yay.yml
   vars:
     package_s:
+      # Graphic Card Drivers
       - glibc
       - lib32-glibc
-      # Graphic Card Drivers
+      - wayland
       - libva
       - intel-media-driver
       - libva-utils
