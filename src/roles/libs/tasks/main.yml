@@ -4,9 +4,12 @@
     package_s:
       - glibc
       - lib32-glibc
+      # Graphic Card Drivers
       - libva
       - intel-media-driver
       - libva-utils
+      # Fonts
       - nerd-fonts-hack
+      # Bluetooth
       - bluez
       - bluez-utils
