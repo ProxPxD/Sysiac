@@ -3,7 +3,7 @@ function mkcv
     set -l name $argv[1]
     set -l role 'Software Engineer'
     if test (count $argv) -ge 2
-        set role $argv[2]
+        set role (string join _ argv[2..-1])
     end
     set -l role (
         string replace -ar ' ?& ?' '_and_' -- $role |
