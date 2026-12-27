@@ -1,0 +1,9 @@
+- name: Install bitwarden-cli
+  import_tasks: ../tasks/yay.yml
+  vars:
+    package_s: [bitwarden-cli]
+
+- name: Configure Vaultwarden server
+  command:
+    argv: [bw, config, server, 'https://localhost:{{ports.vaultwarden}}']
+  changed_when: false

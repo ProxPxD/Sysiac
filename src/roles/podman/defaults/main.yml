@@ -47,7 +47,7 @@ podman:
             - '{{all_paths.vaultwarden_mount}}/data/:/data'
             - '{{all_paths.vaultwarden_mount}}/ssl:/ssl:Z'
           environment:
-            DOMAIN: 'https://proxpxd.vaultwarden.pl'
+            DOMAIN: 'https://vaultwarden.proxpxd.pl'
             ROCKET_TLS: '{certs="/ssl/localhost.pem",key="/ssl/localhost-key.pem"}'
           labels:
             - app=vaultwarden

@@ -20,6 +20,13 @@
         cmd: mkcert -install
       when: not (mkcert_caroot.stdout | trim is directory)
 
+- name: Configure Node.js to trust mkcert CA
+  copy:
+    dest: '{{conf_path}}/fish/conf.d/node-extra-ca.fish'
+    content: |
+      set -gx NODE_EXTRA_CA_CERTS "{{mkcert_caroot.stdout | trim}}/rootCA.pem"
+    mode: '0644'
+
 - name: Generate Vaultwarden certificate
   command:
     chdir: '{{podman.paths.vaultwarden_mount}}/ssl'
@@ -34,3 +41,11 @@
   include_tasks: ../tasks/establish-podman-app.yml
   vars:
     app_name: vaultwarden
+    apply:
+      tags: [vaultwarden]
+
+- name: Establish CLI
+  import_tasks: cli.yml
+  vars:
+    apply:
+      tags: [vaultwarden, vaultwarden-cli]
