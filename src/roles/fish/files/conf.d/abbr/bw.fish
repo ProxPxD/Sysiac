@@ -1,1 +1,1 @@
-abbr -a -- bwunl   'set -gx BW_SESSION (bw unlock --raw)'
+abbr -a -- bwu   'set -gx BW_SESSION (bw unlock --raw)'
