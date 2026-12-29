@@ -7,6 +7,7 @@ abbr -a -- anvaul   'ansible-vault'
 abbr -a -- anvau    'ansible-vault'
 abbr -a -- anva     'ansible-vault'
 abbr -a -- anv      'ansible-vault'
+abbr -a -- anc      'ansible-vault create'
 abbr -a -- anve     'ansible-vault edit'
 abbr -a -- anvv     'ansible-vault view'
 ## specific
