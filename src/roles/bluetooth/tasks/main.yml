@@ -1,3 +1,8 @@
+- name: Install Bluetooth Utils
+  import_tasks: ../tasks/yay.yml
+  vars:
+    package_s: [bluez, bluez-utils]
+
 - name: Enable Bluetooth
   systemd:
     name: bluetooth.service

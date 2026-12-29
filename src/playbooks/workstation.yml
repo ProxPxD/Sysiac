@@ -14,7 +14,7 @@
     - role: ssl
       tags: [ssl]
     # Simple
-    - role: system
+    - role: system-overview
       tags: [system]
     - role: fonts
       tags: [fonts]
@@ -31,6 +31,8 @@
     # Linux UI
     - role: virtual-desktops
       tags: [virtual-desktops]
+    - role: sound
+      tags: [sound]
     - role: shortcuts
       tags: [shortcuts]
     - role: sddm

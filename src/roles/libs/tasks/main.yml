@@ -11,6 +11,3 @@
       - libva-utils
       # Fonts
       - nerd-fonts-hack
-      # Bluetooth
-      - bluez
-      - bluez-utils
