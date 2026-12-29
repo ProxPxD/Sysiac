@@ -1,0 +1,5 @@
+abbr -a -- bwu    'set -gx BW_SESSION (bw unlock --raw)'
+abbr -a -- bwg    'bw get'
+abbr -a -- bwgi   'bw get item'
+abbr -a -- bwgp   'bw get password'
+abbr -a -- bwgen  'bw generate -ulns --length 32'

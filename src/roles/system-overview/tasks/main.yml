@@ -6,4 +6,4 @@
   loop_control:
     loop_var: 'path'
   loop:
-    - '{{system_path}}'
+  - '{{system_path}}'
