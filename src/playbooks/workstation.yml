@@ -9,6 +9,8 @@
       tags: [libs]
     - role: basic-tools
       tags: [basic-tools]
+    - role: network
+      tags: [network]
     - role: printers
       tags: [printers]
     - role: ssl

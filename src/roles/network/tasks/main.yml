@@ -1,0 +1,8 @@
+- name: Set Home Zone
+  nmcli:
+    conn_name: '{{wifi_name}}'
+    zone: home
+    state: present
+  loop: '{{wifi_names}}'
+  loop_control:
+    loop_var: wifi_name
