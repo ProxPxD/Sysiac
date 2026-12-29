@@ -31,8 +31,6 @@
     # Linux UI
     - role: virtual-desktops
       tags: [virtual-desktops]
-    - role: sound
-      tags: [sound]
     - role: shortcuts
       tags: [shortcuts]
     - role: sddm
